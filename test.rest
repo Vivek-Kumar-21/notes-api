@@ -1,0 +1,39 @@
+@baseUrl = http://localhost:3000
+
+### Home Route
+GET {{baseUrl}}
+
+###
+
+# Get all notes
+GET {{baseUrl}}/notes
+
+###
+
+# Get note by ID
+GET {{baseUrl}}/notes/1
+
+###
+
+# Create a note
+POST {{baseUrl}}/notes
+Content-Type: application/json
+
+{
+    "title": "Learn Express.js"
+}
+
+###
+
+# Update a note
+PUT {{baseUrl}}/notes/1
+Content-Type: application/json
+
+{
+    "title": "Master Express.js"
+}
+
+###
+
+# Delete a note
+DELETE {{baseUrl}}/notes/1
